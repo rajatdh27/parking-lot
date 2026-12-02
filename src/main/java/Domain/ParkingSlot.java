@@ -1,0 +1,48 @@
+package Domain;
+
+import java.util.UUID;
+
+public class ParkingSlot {
+    private UUID id;
+    private Vehicle slotType;
+    private boolean isOccupied;
+    private int floorNumber;
+
+    public ParkingSlot(Vehicle slotType, int floorNumber){
+        this.id=UUID.randomUUID();
+        this.slotType=slotType;
+        this.isOccupied=false;
+        this.floorNumber=floorNumber;
+    }
+
+    public UUID getId() {
+        return id;
+    }
+
+    public Vehicle getSlotType() {
+        return slotType;
+    }
+
+    public boolean isOccupied() {
+        return isOccupied;
+    }
+
+    public int getFloorNumber() {
+        return floorNumber;
+    }
+
+    public void setOccupied(boolean occupied) {
+        isOccupied = occupied;
+    }
+
+    @Override
+    public String toString() {
+        return "ParkingSlot{" +
+                "id=" + id +
+                ", slotType=" + slotType +
+                ", isOccupied=" + isOccupied +
+                ", floorNumber=" + floorNumber +
+                '}';
+    }
+
+}
