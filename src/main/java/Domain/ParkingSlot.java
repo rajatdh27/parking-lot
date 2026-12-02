@@ -4,11 +4,11 @@ import java.util.UUID;
 
 public class ParkingSlot {
     private UUID id;
-    private Vehicle slotType;
+    private VehicleType slotType;
     private boolean isOccupied;
     private int floorNumber;
 
-    public ParkingSlot(Vehicle slotType, int floorNumber){
+    public ParkingSlot(VehicleType slotType, int floorNumber){
         this.id=UUID.randomUUID();
         this.slotType=slotType;
         this.isOccupied=false;
@@ -19,7 +19,7 @@ public class ParkingSlot {
         return id;
     }
 
-    public Vehicle getSlotType() {
+    public VehicleType getSlotType() {
         return slotType;
     }
 
